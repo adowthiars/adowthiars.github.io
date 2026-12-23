@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空无限_星空无限探索指南_星空无限天文观测品牌</title>
+<meta name="description" content="星空无限品牌专注天文观测与星空探索体验，提供星空无限望远镜、观测指南、星空无限主题旅行与科普课程，让每一次仰望都更接近浩瀚宇宙。">
+<meta name="keywords" content="星空无限,星空观测,天文望远镜,星空摄影,星空旅行,天文科普">
+<meta name="author" content="星空无限">
+<meta property="og:title" content="星空无限_星空无限探索指南_星空无限天文观测品牌">
+<meta property="og:description" content="星空无限品牌专注天文观测与星空探索体验，提供星空无限望远镜、观测指南、星空无限主题旅行与科普课程。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xingkongwuxian.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "星空无限",
+  "url": "https://www.xingkongwuxian.example/",
+  "description": "星空无限是一个专注天文观测体验、星空摄影与天文科普的品牌，致力于让更多人通过星空无限设备与活动认识宇宙。",
+  "logo": "https://www.xingkongwuxian.example/logo.png",
+  "sameAs": ["https://weibo.com/xingkongwuxian", "https://www.douyin.com/xingkongwuxian"],
+  "address": {"@type": "PostalAddress", "addressLocality": "杭州", "addressCountry": "CN"}
+}
+</script>
+<style>
+:root{
+  --deep:#0b1430;
+  --deep2:#12204a;
+  --accent:#5f8bff;
+  --accent2:#9db8ff;
+  --gold:#f2c14e;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --text:#1b2440;
+  --muted:#5a6785;
+  --line:#dbe3f4;
+  --radius:16px;
+  --shadow:0 12px 32px rgba(18,32,74,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;font-weight:700}
+h1{font-size:clamp(1.9rem,4.6vw,3.2rem);letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,2.8vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+.btn{
+  display:inline-block;padding:.85rem 1.8rem;border-radius:999px;
+  background:linear-gradient(120deg,var(--accent),#3d63e0);color:#fff;font-weight:600;
+  border:none;cursor:pointer;font-size:.95rem;transition:transform .25s,box-shadow .25s,background .25s;
+  box-shadow:0 8px 20px rgba(60,99,224,.28);
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(60,99,224,.38)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--accent2);border:1px solid rgba(157,184,255,.6);box-shadow:none}
+.btn.ghost:hover{background:rgba(157,184,255,.12);color:#fff}
+
+/* 顶部导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(11,20,48,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(157,184,255,.14);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;font-size:1.25rem;letter-spacing:1px}
+.logo .star{
+  width:34px;height:34px;border-radius:50%;flex:none;
+  background:radial-gradient(circle at 32% 30%,#fff,var(--accent2) 35%,var(--accent) 70%,#1a2c66);
+  box-shadow:0 0 16px rgba(95,139,255,.8);
+  position:relative;
+}
+.logo .star::after{
+  content:"";position:absolute;inset:-6px;border-radius:50%;
+  border:1px dashed rgba(157,184,255,.45);animation:spin 14s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+nav.main-nav ul{display:flex;gap:1.6rem}
+nav.main-nav a{color:#d6e0ff;font-size:.94rem;padding:.4rem 0;position:relative;transition:color .2s}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--gold);transition:width .3s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:#fff}
+nav.main-nav a:hover::after{width:100%}
+nav.main-nav a.active{color:#fff}
+nav.main-nav a.active::after{width:100%}
+.menu-toggle{
+  display:none;background:transparent;border:1px solid rgba(157,184,255,.4);color:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(ellipse at 20% 10%,#1d3270 0%,#0b1430 55%,#070d22 100%);
+  padding:clamp(3.5rem,8vw,7rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 22%,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 28% 68%,#cfe0ff 50%,transparent 51%),
+    radial-gradient(2px 2px at 46% 18%,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 62% 52%,#ffe9a8 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 78% 26%,#fff 50%,transparent 51%),
+    radial-gradient(2px 2px at 88% 74%,#cfe0ff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 35% 88%,#fff 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 70% 92%,#ffe9a8 50%,transparent 51%);
+  opacity:.75;animation:twinkle 6s ease-in-out infinite alternate;
+}
+@keyframes twinkle{from{opacity:.45}to{opacity:.95}}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero h1{margin-bottom:1.1rem}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{color:#c9d7ff;font-size:clamp(1rem,1.6vw,1.15rem);max-width:38rem;margin-bottom:1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem}
+.hero-stats{display:flex;gap:2.4rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.6rem;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#93a7d9}
+.hero-figure{
+  border-radius:24px;overflow:hidden;border:1px solid rgba(157,184,255,.25);
+  box-shadow:0 24px 60px rgba(0,0,0,.45);background:#0d1738;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  padding:.8rem 1.1rem;font-size:.82rem;color:#a9bce8;background:rgba(9,15,36,.9);
+}
+
+/* 通用区块 */
+section{padding:clamp(3rem,6vw,5.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2.4rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);background:rgba(95,139,255,.1);padding:.3rem .9rem;border-radius:999px;margin-bottom:.9rem;font-weight:700;
+}
+.sec-head p{color:var(--muted);margin-top:.8rem}
+.alt{background:#fff}
+
+/* 数据横条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.metric{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+  transition:transform .25s,border-color .25s;
+}
+.metric:hover{transform:translateY(-5px);border-color:var(--accent2)}
+.metric b{display:block;font-size:clamp(1.5rem,2.6vw,2rem);color:var(--accent)}
+.metric span{font-size:.88rem;color:var(--muted)}
+
+/* 产品筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.5rem 1.15rem;font-size:.88rem;cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.search-box{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .5rem .45rem 1rem}
+.search-box input{border:none;outline:none;font-size:.92rem;width:clamp(9rem,22vw,16rem);background:transparent;color:var(--text)}
+.search-box button{border:none;background:var(--deep2);color:#fff;border-radius:999px;padding:.42rem 1rem;cursor:pointer;font-size:.85rem}
+.search-box button:hover{background:var(--accent)}
+.search-hint{font-size:.85rem;color:var(--muted);min-height:1.4rem;margin-bottom:1rem}
+
+.grid-products{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(18,32,74,.16);border-color:var(--accent2)}
+.card-img{position:relative;overflow:hidden;background:#0d1738}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(11,20,48,.82);color:#ffe9a8;
+  font-size:.75rem;padding:.28rem .75rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.5rem;font-size:1.08rem}
+.card-body p{color:var(--muted);font-size:.9rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.price{color:#3d63e0;font-weight:700;font-size:1rem}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.7rem}
+.tag{font-size:.72rem;color:var(--accent);background:rgba(95,139,255,.1);padding:.15rem .55rem;border-radius:6px}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.8rem;
+  cursor:pointer;color:var(--muted);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.fav-btn.on{background:#fff4d8;border-color:var(--gold);color:#a97a12;font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 时间线/资讯 */
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem}
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:110px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem;transition:.25s;box-shadow:var(--shadow);
+}
+.news-item:hover{border-color:var(--accent2);transform:translateX(4px)}
+.news-item img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;width:110px;height:110px}
+.news-item h3{font-size:1rem;margin-bottom:.4rem}
+.news-item p{font-size:.86rem;color:var(--muted)}
+.news-meta{font-size:.76rem;color:var(--accent);margin-top:.5rem;display:flex;gap:.8rem;align-items:center}
+.side-card{background:linear-gradient(160deg,var(--deep2),var(--deep));color:#dbe4ff;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.side-card h3{color:#fff;margin-bottom:.9rem}
+.side-card ul{display:grid;gap:.75rem}
+.side-card li{display:flex;justify-content:space-between;border-bottom:1px dashed rgba(157,184,255,.22);padding-bottom:.65rem;font-size:.9rem}
+.side-card li span{color:var(--gold)}
+.side-card .btn{margin-top:1.2rem;width:100%;text-align:center}
+
+/* 故事 / 点赞 */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:.25s}
+.article-card:hover{border-color:var(--accent2);transform:translateY(-4px)}
+.article-card h3{margin-bottom:.6rem}
+.article-card p{color:var(--muted);font-size:.92rem}
+.article-foot{display:flex;align-items:center;gap:.8rem;margin-top:1.1rem;flex-wrap:wrap}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.84rem;
+  cursor:pointer;color:var(--muted);transition:.2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover{border-color:#e46a7a;color:#e46a7a}
+.like-btn.on{background:#ffeef0;border-color:#e46a7a;color:#d84b60;font-weight:600}
+.icon-link{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.84rem;
+  cursor:pointer;color:var(--muted);transition:.2s;
+}
+.icon-link:hover{border-color:var(--accent);color:var(--accent)}
+.icon-link:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* 课程 */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  position:relative;overflow:hidden;box-shadow:var(--shadow);transition:.25s;
+}
+.step::before{
+  content:attr(data-n);position:absolute;top:-1rem;right:.6rem;font-size:4.4rem;font-weight:800;
+  color:rgba(95,139,255,.09);line-height:1;
+}
+.step:hover{border-color:var(--accent2);transform:translateY(-5px)}
+.step h3{margin-bottom:.6rem;color:var(--deep2)}
+.step p{color:var(--muted);font-size:.92rem}
+
+/* FAQ */
+.faq{display:grid;gap:.85rem;max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--text);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--accent)}
+.faq-q:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.faq-q .mark{color:var(--accent);font-size:1.3rem;transition:transform .3s;flex:none}
+.faq-item.on .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted);font-size:.93rem}
+.faq-a p{padding:0 1.2rem 1.15rem}
+
+/* 页脚 */
+footer.site{background:var(--deep);color:#a9bce8;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:1rem}
+footer.site p{font-size:.88rem}
+footer.site li{margin-bottom:.55rem;font-size:.88rem;transition:.2s}
+footer.site li a:hover{color:var(--gold)}
+.footer-bottom{
+  border-top:1px solid rgba(157,184,255,.16);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.82rem;
+}
+.copyright{background:var(--deep);color:#8298c9}
+
+/* 弹窗 / toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(7,13,34,.68);display:none;align-items:center;justify-content:center;
+  z-index:100;padding:1rem;backdrop-filter:blur(4px);
+}
+.modal-mask.on{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 30px 70px rgba(0,0,0,.4);
+  animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.8rem;color:var(--deep2)}
+.modal p{color:var(--muted);font-size:.92rem;margin-bottom:1rem}
+.modal label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.35rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.92rem;
+  font-family:inherit;margin-bottom:.9rem;resize:vertical;
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);opacity:0;
+  background:rgba(11,20,48,.94);color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;
+  z-index:120;pointer-events:none;transition:.3s;box-shadow:0 12px 30px rgba(0,0,0,.35);
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(140deg,var(--accent),#3d63e0);color:#fff;border:none;font-size:1.15rem;
+  cursor:pointer;box-shadow:0 10px 24px rgba(60,99,224,.4);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.back-top.on{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-4px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .menu-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:68px;background:rgba(11,20,48,.98);
+    border-bottom:1px solid rgba(157,184,255,.16);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.5rem 1.2rem 1.2rem}
+  nav.main-nav li{border-bottom:1px dashed rgba(157,184,255,.18)}
+  nav.main-nav a{display:block;padding:.85rem 0}
+  .hero-stats{gap:1.4rem}
+  .steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:80px 1fr}
+  .news-item img{width:80px;height:80px}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{justify-content:space-between}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column}
+}
+@media (max-width:480px){
+  .metrics{grid-template-columns:1fr 1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="星空无限 首页">
+      <span class="star" aria-hidden="true"></span>星空无限
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌</a></li>
+        <li><a href="#products">装备</a></li>
+        <li><a href="#news">星空资讯</a></li>
+        <li><a href="#guide">观测指南</a></li>
+        <li><a href="#course">课程活动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开或收起导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>星空无限：把整片夜空<span>装进你的视野</span></h1>
+        <p class="lead">星空无限是一个专注于天文观测体验、星空摄影与天文科普的品牌。从便携望远镜到暗夜观星营地，我们用可靠的设备与细致的指导，让初学者也能在第一次仰望时辨认出猎户座、土星与银河。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">浏览观测装备</a>
+          <a class="btn ghost" href="#course">预约观星活动</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>星空观测经验</span></div>
+          <div><strong>48 处</strong><span>合作暗夜营地</span></div>
+          <div><strong>9.6 万</strong><span>位观星爱好者同行</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=1200&q=80" alt="星空无限观星营地夜空中清晰的银河与星轨" loading="eager" width="1200" height="900">
+        <figcaption>星空无限 2026 冬季推荐观测地 · 海拔 2400 米暗夜营地实拍</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">关于星空无限</span>
+        <h2>让每一次抬头，都成为一次真正的探索</h2>
+        <p>星空无限相信，宇宙的尺度可以让人重新认识自己。我们把天文观测拆解成普通人也能掌握的步骤：选地点、看天气、调设备、认星座，再慢慢走向更深的天体摄影与深空观测。品牌成立以来，围绕「星空无限」三个字，我们建立了装备线、观测线、内容线与社群线，形成一套完整的星空入门路径。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>28 类</b><span>观测装备与配件</span></div>
+        <div class="metric"><b>960+</b><span>场线下观星活动</span></div>
+        <div class="metric"><b>320 篇</b><span>星空无限观测笔记</span></div>
+        <div class="metric"><b>4.9 / 5</b><span>会员综合满意度</span></div>
+      </div>
+      <p style="margin-top:1.8rem;color:var(--muted);max-width:58rem">从城市阳台到高原旷野，星空无限的团队走过大量观测点，记录不同季节、不同海拔下的可见天象。我们希望把这份积累转化为可执行的建议：一台适合你所在城市光污染环境的望远镜，一份随手可查的观星日历，以及一位在场时能耐心解答的观测指导。星空无限不做遥不可及的天文术语堆砌，只提供真正可用的方法与真诚可信的陪伴。</p>
+    </div>
+  </section>
+
+  <!-- 装备 -->
+  <section id="products" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">装备中心</span>
+        <h2>星空无限观测装备：按场景挑选你的第一台望远镜</h2>
+        <p>不同观测目标对应完全不同的设备。城市阳台看月亮与行星、郊外露营拍银河、高原深空长时间曝光，各有取舍。下面的筛选器会按关键词实时过滤，帮助你快速定位适合的星空无限装备组合。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="装备分类筛选">
+          <button class="chip on" data-cat="all">全部</button>
+          <button class="chip" data-cat="入门">入门观测</button>
+          <button class="chip" data-cat="行星">行星观测</button>
+          <button class="chip" data-cat="星空摄影">星空摄影</button>
+          <button class="chip" data-cat="配件">配件与附件</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索装备，如 望远镜 / 赤道仪 / 滤镜" aria-label="搜索星空无限装备">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="grid-products" id="productGrid">
+
+        <article class="card" data-cat="入门" data-name="星空无限 80 折射望远镜" data-desc="适合城市阳台看月面与土星环的入门装备">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=800&q=80" alt="星空无限 80 毫米折射望远镜架设在三脚架上观测夜空" loading="lazy" width="800" height="500">
+            <span class="badge">入门首选</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">入门</span><span class="tag">月亮观测</span></div>
+            <h3>星空无限 80 折射望远镜</h3>
+            <p>80mm 口径折射结构，成像锐利、上手简单。配三档目镜，适合第一次使用望远镜的家庭与亲子观测，能清晰看到月面环形山与土星环轮廓。</p>
+            <div class="card-foot">
+              <span class="price">¥1,680 起</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="行星" data-name="星空无限 150 反射望远镜" data-desc="大口径反射镜，专为行星与月面高倍观测设计">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=800&q=80" alt="星空无限 150 口径反射望远镜在城市楼顶对准行星" loading="lazy" width="800" height="500">
+            <span class="badge">行星专攻</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">行星</span><span class="tag">高倍</span></div>
+            <h3>星空无限 150 反射望远镜</h3>
+            <p>150mm 主镜带来充足进光量，观测木星条纹、火星极冠与月球边缘阴影都更从容。镜筒轻量化处理，单人可完成搬运与对焦。</p>
+            <div class="card-foot">
+              <span class="price">¥3,280 起</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="星空摄影" data-name="星空无限 赤道仪追踪套装" data-desc="轻量化赤道仪与广角镜头的星空摄影组合">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="星空无限赤道仪追踪套装在旷野拍摄银河夜空" loading="lazy" width="800" height="500">
+            <span class="badge">银河摄影</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">星空摄影</span><span class="tag">追踪</span></div>
+            <h3>星空无限 赤道仪追踪套装</h3>
+            <p>便携追踪赤道仪搭配广角大光圈镜头，可在不加导星的情况下完成数分钟银河曝光。适合想从手机拍星空进阶到相机长曝光的爱好者。</p>
+            <div class="card-foot">
+              <span class="price">¥4,560 起</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="配件" data-name="星空无限 双端目镜与变焦附件" data-desc="可切换多倍率的变焦目镜及巴洛镜套装">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=80" alt="星空无限变焦目镜与巴洛镜附件套装摆放特写" loading="lazy" width="800" height="500">
+            <span class="badge">拓展附件</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">配件</span><span class="tag">变焦</span></div>
+            <h3>星空无限 变焦目镜与巴洛镜套装</h3>
+            <p>一支变焦目镜覆盖常见观测倍率，配合 2 倍巴洛镜可快速提升放大效果。全金属镜身、镀膜光学组，减少反光与色散。</p>
+            <div class="card-foot">
+              <span class="price">¥690 起</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="星空摄影" data-name="星空无限 光害滤镜与星点配件" data-desc="城市环境下的光害抑制滤镜">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=80" alt="星空无限光害滤镜拍摄下的城市边缘星空景象" loading="lazy" width="800" height="500">
+            <span class="badge">城市观星</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">星空摄影</span><span class="tag">滤镜</span></div>
+            <h3>星空无限 光害抑制滤镜</h3>
+            <p>针对城市钠灯与 LED 光污染设计，压暗背景天光、提升星点对比。装在相机镜头前端即可使用，让城郊拍摄银河不再完全依赖远行。</p>
+            <div class="card-foot">
+              <span class="price">¥1,180 起</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="入门" data-name="星空无限 双筒观星镜 10×50" data-desc="手持观星双筒望远镜，适合辨认星座与星团">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="星空无限 10×50 双筒观星镜对着深蓝色夜空" loading="lazy" width="800" height="500">
+            <span class="badge">随手观星</span>
+          </div>
+          <div class="card-body">
+            <div class="tag-row"><span class="tag">入门</span><span class="tag">双筒</span></div>
+            <h3>星空无限 双筒观星镜 10×50</h3>
+            <p>10 倍放大与 50mm 物镜口径的平衡组合，视场宽阔，适合第一次辨认星座、扫描银河与观察流星雨。机身握持舒适，可长时间手持。</p>
+            <div class="card-foot">
+              <span class="price">¥780 起</span>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div id="emptyState" class="empty" hidden>没有找到匹配的星空无限装备，试试「望远镜」「滤镜」或切换分类标签。</div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">星空资讯</span>
+        <h2>近期天象与星空无限观测记录</h2>
+        <p>每个季节都有值得等待的夜空时刻。以下内容由星空无限观测团队整理，包含近期可见天象、营地实况与装备实测笔记，帮助你把有限的观测时间用在最好的目标上。</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1502058877233-2a3d0dc4a3f1?auto=format&fit=crop&w=400&q=80" alt="冬季猎户座与星空无限营地夜空" loading="lazy" width="400" height="400">
+            <div>
+              <h3>冬季星空主角：猎户座大星云的最佳观测窗口</h3>
+              <p>12 月下旬到次年 1 月，猎户座在午夜前后升至中天，是全年最容易辨认也最值得拍摄的区域之一。用 80mm 以上口径即可看到星云中心的雾状亮斑。</p>
+              <div class="news-meta"><span>2026-12-03</span><span>观测笔记</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1545156521-77bd85671d30?auto=format&fit=crop&w=400&q=80" alt="星空无限高原暗夜营地的银河拱桥" loading="lazy" width="400" height="400">
+            <div>
+              <h3>星空无限高原营地开放：冬夜观星与保暖要点</h3>
+              <p>高原冬夜透明度极佳，但体感温度可低至零下十度。营地已增设防风观测棚与热饮补给点，并提醒参与者提前适应海拔、分层穿衣、缩短单次户外连续停留时间。</p>
+              <div class="news-meta"><span>2026-11-28</span><span>营地实况</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400&q=80" alt="从轨道视角看到的地球与星空边界" loading="lazy" width="400" height="400">
+            <div>
+              <h3>为什么城市里也能观测：光害等级与滤镜选择解析</h3>
+              <p>理解波特尔光害分级，能帮助你在城市边缘找到更暗的观测窗口。星空无限实测了三种滤镜在不同光害条件下的表现，差别主要体现在背景亮度而非星点锐度。</p>
+              <div class="news-meta"><span>2026-11-20</span><span>装备实测</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=400&q=80" alt="星空无限赤道仪曝光中的星轨与赤道仪细节" loading="lazy" width="400" height="400">
+            <div>
+              <h3>星空摄影入门：从三脚架到赤道仪的四步进阶</h3>
+              <p>很多新手直接在长曝光中遇到星点拖线。星空无限建议按固定三脚架、短曝光叠加、简易赤道仪、导星追踪的顺序逐步升级，每一阶段都能显著提升成片质量。</p>
+              <div class="news-meta"><span>2026-11-12</span><span>摄影技巧</span></div>
+            </div>
+          </article>
+        </div>
+        <aside class="side-card">
+          <h3>十二月观星日历</h3>
+          <ul>
+            <li><span>双子座流星雨</span><strong>12-14 夜间</strong></li>
+            <li><span>月面观测最佳</span><strong>12-18 前后</strong></li>
+            <li><span>木星冲日窗口</span><strong>12-22 整夜</strong></li>
+            <li><span>土星环可见</span><strong>12 月上旬傍晚</strong></li>
+            <li><span>银河中心窗口</span><strong>1 月中下旬</strong></li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.86rem;color:#a9bce8">以上时间按北半球中纬度计算，实际观测请结合当地云量与月相。</p>
+          <a class="btn" href="#course">预约星空活动</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观测指南 -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观测指南</span>
+        <h2>星空无限观测手记：把每一次仰望变成可复现的经验</h2>
+        <p>好天气不常有，好的观测准备可以自己创造。以下三篇手记分别对应出发前的准备、现场的调焦与拍摄、以及观测后的复盘，适合作为第一次户外观星的行动清单。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="article-card">
+          <h3>出发前：三看、两备、一确认</h3>
+          <p>看云量、看月相、看光害地图；备保暖衣物与红光手电；确认观测点是否有照明与地面硬化。星空无限的经验是，提前两小时查看逐小时云图，比事后抱怨天气有用得多。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">126</span></button>
+            <button class="icon-link copy-link" type="button" data-url="#guide">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <h3>现场：先低倍找目标，再逐步升倍</h3>
+          <p>把高倍目镜留到最后。先用最低倍率加寻星镜对准亮星，确认目标后再更换目镜。调焦时从模糊到清晰反复两次，避免错过最佳焦点位置，这个动作能明显减少新手的手忙脚乱。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">98</span></button>
+            <button class="icon-link copy-link" type="button" data-url="#guide">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <h3>复盘：记录比拍摄更重要</h3>
+          <p>写下日期、地点、温度、透明度与看到的深空目标。星空无限的会员日志里，正是这些看似琐碎的记录，让一年后的同一晚更容易判断该去哪、看什么、带哪些装备。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">152</span></button>
+            <button class="icon-link copy-link" type="button" data-url="#guide">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.8rem;color:var(--muted);max-width:58rem">对大多数初学者来说，肉眼能辨认的星座与星团本身就是极好的目标。先熟悉北斗七星与仙后座，再借助双筒望远镜找到昴星团与猎户座腰带，这条路径几乎不依赖任何昂贵设备。星空无限始终建议，让设备配合人的好奇心，而不是让参数反过来限制探索。</p>
+    </div>
+  </section>
+
+  <!-- 课程活动 -->
+  <section id="course">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">课程与活动</span>
+        <h2>星空无限线下课程：从零基础到独立观测</h2>
+        <p>课程以小班制进行，强调动手操作与现场答疑。每节课都包含装备实操、天象讲解与拍摄练习，结束后可带走自己的观测记录。</p>
+      </div>
+      <div class="steps">
+        <div class="step" data-n="01">
+          <h3>入门夜：认识一台望远镜</h3>
+          <p>拆装、调焦、更换目镜、使用寻星镜，完整走一遍观测流程。适合第一次接触天文设备的学员，现场提供星空无限入门机型实操。</p>
+        </div>
+        <div class="step" data-n="02">
+          <h3>进阶夜：月面与行星观测</h3>
+          <p>学习月相与行星可见窗口，掌握高倍观测时的稳定与避震技巧。课程安排在城市周边开阔场地，交通便利，晚间两小时即可完成。</p>
+        </div>
+        <div class="step" data-n="03">
+          <h3>银河夜：星空摄影实战</h3>
+          <p>从构图、对焦、曝光参数到后期降噪，一次完整的银河拍摄流程。学员可自带相机，也可使用星空无限提供的赤道仪与滤镜进行体验。</p>
+        </div>
+      </div>
+      <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap">
+        <button class="btn" type="button" id="openSignup">预约课程名额</button>
+        <button class="btn ghost" type="button" id="openReport" style="color:var(--accent);border-color:var(--line)">活动信息有误？反馈给我们</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于星空无限观测的疑问，一次说清</h2>
+        <p>以下问题来自线上咨询与线下活动的高频提问，点击问题标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有基础，第一次观星该准备什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先准备一件保暖外套、一双防滑鞋、一支红光手电，以及一份当月的观星日历。设备方面，星空无限更推荐从双筒望远镜开始，配合肉眼认星座，等熟悉夜空后再考虑单筒望远镜。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">城市里光污染严重，还能看到星空吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>能看到。城市夜空仍可观测月亮、行星与少数亮星，配合轻微的红光照明与适应暗环境的时间，发现密度会超出预期。若想拍摄银河，建议选择城郊开阔地或加入星空无限的营地活动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">星空无限的课程需要自带设备吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。入门与进阶夜课程会提供星空无限望远镜与基础配件供学员分批实操；银河摄影课建议自带相机机身与三脚架，其他追踪与滤镜设备由主办方准备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到阴雨天活动会怎么安排？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如云量过高导致无法观测，课程会调整为室内天象讲解与设备拆装练习，并提供一次免费改期资格。活动前一天工作人员会通过短信与站内消息通知具体安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童可以参加观星活动吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>6 岁以上儿童可在家长陪同下参加亲子观测场次。考虑到夜间湿滑与低温，活动现场会预留室内休息区，并建议为孩子准备保暖帽与备用鞋袜。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>星空无限</h4>
+        <p>专注天文观测体验、星空摄影与天文科普。我们希望用可靠的装备与耐心的指导，让更多人拥有属于自己的星空记忆。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#products">观测装备</a></li>
+          <li><a href="#news">星空资讯</a></li>
+          <li><a href="#guide">观测指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#course">课程与活动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#products">装备筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>观测咨询：400-800-2026</li>
+          <li>活动报名：event@xingkongwuxian.cn</li>
+          <li>地址：杭州市西湖区天文产业园 3 号楼</li>
+          <li>服务时间：每日 09:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星空无限 · 保留所有权利</span>
+      <span>星空无限 · 天文观测与星空探索品牌</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 报名弹窗 -->
+<div class="modal-mask" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+  <div class="modal">
+    <h3 id="signupTitle">预约星空无限课程</h3>
+    <p>填写信息后我们会在一个工作日内与你确认场次与集合地点。</p>
+    <form id="signupForm">
+      <label for="sName">称呼</label>
+      <input id="sName" type="text" required placeholder="例如：林同学">
+      <label for="sPhone">联系电话</label>
+      <input id="sPhone" type="tel" required placeholder="用于接收活动通知">
+      <label for="sCourse">意向课程</label>
+      <input id="sCourse" type="text" value="进阶夜：月面与行星观测" placeholder="填写课程名称">
+      <div class="modal-actions">
+        <button class="btn ghost" type="button" data-close style="color:var(--muted);border-color:var(--line)">取消</button>
+        <button class="btn" type="submit">提交预约</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">活动信息反馈</h3>
+    <p>发现时间、地点或设备说明有误？请告诉我们，星空无限会尽快核对更新。</p>
+    <form id="reportForm">
+      <label for="rContent">反馈内容</label>
+      <textarea id="rContent" rows="4" required placeholder="请描述您发现的问题"></textarea>
+      <div class="modal-actions">
+        <button class="btn ghost" type="button" data-close style="color:var(--muted);border-color:var(--line)">取消</button>
+        <button class="btn" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 140, current = sections[0];
+    sections.forEach(function(sec){ if(sec.offsetTop <= pos) current = sec; });
+    navLinks.forEach(function(a){
+      var active = current && a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('active', !!active);
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast'), toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('#chips .chip');
+  var grid = document.getElementById('productGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var hay = (card.getAttribute('data-name') + ' ' + card.getAttribute('data-desc') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okKw = (!kw || hay.indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    if(kw || activeCat !== 'all'){
+      searchHint.textContent = '已为你筛选出 ' + shown + ' 款星空无限装备' + (activeCat !== 'all' ? '（分类：' + activeCat + '）' : '') + (kw ? ' · 关键词「' + searchInput.value.trim() + '」' : '');
+    }else{
+      searchHint.textContent = '';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏该星空无限装备' : '已取消收藏');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var base = parseInt(countEl.getAttribute('data-base') || countEl.textContent, 10);
+      countEl.setAttribute('data-base', base);
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      countEl.textContent = on ? base + 1 : base;
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + btn.getAttribute('data-url');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('on');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){ document.getElementById(id).classList.add('on'); }
+  function closeModals(){ document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('on'); }); }
+  document.getElementById('openSignup').addEventListener('click', function(){ openModal('signupModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', closeModals); });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModals(); });
+
+  document.getElementById('signupForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModals();
+    this.reset();
+    toast('预约已提交，星空无限将与您确认场次');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModals();
+    this.reset();
+    toast('感谢反馈，我们会尽快核对活动信息');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  backTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 滚动监听 */
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      highlight();
+      backTop.classList.toggle('on', window.scrollY > 480);
+      ticking = false;
+    });
+  });
+  highlight();
+})();
+</script>
+</body>
+</html>
